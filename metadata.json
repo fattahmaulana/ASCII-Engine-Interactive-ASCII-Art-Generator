@@ -1,0 +1,5 @@
+{
+  "name": "ASCII XP - Image to ASCII Converter",
+  "description": "A Windows XP-styled image to ASCII converter with interactive controls and export options.",
+  "requestFramePermissions": []
+}

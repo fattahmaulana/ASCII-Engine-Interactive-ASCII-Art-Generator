@@ -1,0 +1,103 @@
+
+@import url("https://fonts.googleapis.com/css2?family=VT323&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-tahoma: "Tahoma", "Verdana", sans-serif;
+  --font-ascii: "VT323", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#008080] font-tahoma text-black;
+  }
+}
+
+@layer components {
+  .xp-outset {
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #808080;
+    border-bottom: 2px solid #808080;
+    box-shadow: 1px 1px 0px 0px #000000;
+  }
+
+  .xp-inset {
+    border-top: 2px solid #808080;
+    border-left: 2px solid #808080;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+  }
+
+  .xp-button {
+    background-color: #C0C0C0;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #808080;
+    border-bottom: 2px solid #808080;
+    box-shadow: 1px 1px 0px 0px #000000;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .xp-button:active {
+    border-top: 2px solid #808080;
+    border-left: 2px solid #808080;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    box-shadow: inset 1px 1px 0px 0px #000000;
+    padding-top: 5px;
+    padding-left: 17px;
+    padding-right: 15px;
+    padding-bottom: 3px;
+  }
+
+  .xp-button-bold {
+    font-weight: 700;
+    font-family: "Tahoma", sans-serif;
+  }
+
+  .xp-title-bar {
+    background: linear-gradient(90deg, #A5A5A5 0%, #D8D8D8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    color: white;
+    font-weight: 700;
+    font-size: 0.875rem;
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.3);
+  }
+
+  .xp-window {
+    background-color: #C0C0C0;
+    padding: 0.25rem;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #808080;
+    border-bottom: 2px solid #808080;
+    box-shadow: 1px 1px 0px 0px #000000;
+  }
+
+  .animate-spin-slow {
+    animation: spin 3s linear infinite;
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+}
